@@ -22,7 +22,7 @@
   networking = {
     hostName = "server";
     firewall.enable = true;
-    interfaces.enp6s0.ipv4.addresses = [
+    interfaces.enp8s0.ipv4.addresses = [
       {
         address = "10.0.10.4";
         prefixLength = 24;
@@ -30,7 +30,7 @@
     ];
     defaultGateway = {
       address = "10.0.10.1";
-      interface = "enp6s0";
+      interface = "enp8s0";
     };
     nameservers = [
       "1.1.1.1"
