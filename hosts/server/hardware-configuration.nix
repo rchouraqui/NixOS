@@ -17,11 +17,10 @@
   boot.initrd.availableKernelModules = [
     "xhci_pci"
     "ahci"
+    "mpt3sas"
     "nvme"
     "usbhid"
-    "usb_storage"
     "sd_mod"
-    "sr_mod"
   ];
   boot.initrd.kernelModules = [ ];
   boot.kernelModules = [ "kvm-intel" ];
