@@ -318,7 +318,7 @@ in
 
         update-arr-containers = {
           script = ''
-            containers=(gluetun qbittorrent prowlarr sonarr radarr)
+            containers=(gluetun qbittorrent prowlarr sonarr radarr seerr bazarr)
 
             for container in "''${containers[@]}"; do
               image=$(${pkgs.docker}/bin/docker inspect --format='{{.Config.Image}}' "$container")
