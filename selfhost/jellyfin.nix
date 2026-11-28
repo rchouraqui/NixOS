@@ -201,6 +201,7 @@ in
         libva
         libva-utils
         vdpauinfo
+        jellyfin-ffmpeg
       ];
       sessionVariables = {
         LIBVA_DRIVER_NAME = "iHD";
