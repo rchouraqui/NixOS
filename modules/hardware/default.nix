@@ -110,6 +110,11 @@ in
       ++ [
         inputs.agenix.packages.${pkgs.system}.agenix
       ];
+
     age.identityPaths = [ "/etc/ssh/ssh_host_ed25519_key" ];
+
+    services = {
+      upower.enable = true;
+    };
   };
 }
