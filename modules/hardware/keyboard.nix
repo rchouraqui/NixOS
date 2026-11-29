@@ -11,6 +11,6 @@ in
 {
   services.xserver.xkb = {
     layout = "us";
-    variant = "";
+    variant = "intl";
   };
 }
