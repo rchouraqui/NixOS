@@ -1,10 +1,12 @@
 let
   framework = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIGgR92yn3ANd1n1s+jbGRM/+Y1iV7GEYh2fDLLp+8PdL root@nixos-framework";
   server = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIEx39A/Xig4JtGkkFi/RoId3xwHhk5wPx4YVGwjmwOMr root@server";
+  fix = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAuZOQgDSEWD1/MsnWid66jtqjrTaBmUzG5Po84tQDBV root@fix";
 
   systems = [
     framework
     server
+    fix
   ];
 
 in
