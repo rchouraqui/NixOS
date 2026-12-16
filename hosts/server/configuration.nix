@@ -32,6 +32,7 @@
       address = "10.0.10.1";
       interface = "enp8s0";
     };
+    enableIPv6 = false;
     nameservers = [
       "1.1.1.1"
       "1.0.0.1"
