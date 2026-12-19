@@ -53,7 +53,7 @@
     };
 
     nixvim = {
-      url = "github:EniumRaphael/nixvim";
+      url = "git+https://codeberg.org/the_raph/nixvim";
       inputs = {
         nixpkgs.follows = "nixpkgs";
         home-manager.follows = "home-manager";
