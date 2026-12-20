@@ -63,6 +63,14 @@ let
       lib
       ;
   };
+  backup = import ./backup.nix {
+    inherit
+      inputs
+      config
+      pkgs
+      lib
+      ;
+  };
   cfg = config.selfhost;
 
 in
@@ -75,9 +83,16 @@ in
     nextcloud
     sso
     vault
+    backup
   ];
 
   options.selfhost = {
+    backup = lib.mkOption {
+      type = lib.types.bool;
+      default = false;
+      description = "Enable S3 backups (restic) of the self-hosted services";
+    };
+
     htop = lib.mkOption {
       type = lib.types.bool;
       default = false;
