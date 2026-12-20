@@ -24,4 +24,6 @@ in
   "grafana-secret-key.age".publicKeys = systems;
   "vault-secret-env.age".publicKeys = systems;
   "vault-oidc-secret.age".publicKeys = systems;
+  "restic-password.age".publicKeys = systems;
+  "restic-s3-env.age".publicKeys = systems;
 }
